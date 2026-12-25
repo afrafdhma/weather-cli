@@ -1,0 +1,10 @@
+*.exe
+*.test
+weather-cli
+weather_cache.json
+.DS_Store
+.done
+.published
+.env
+target/
+__pycache__/
